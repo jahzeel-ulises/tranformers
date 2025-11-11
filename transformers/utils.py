@@ -2,7 +2,6 @@ import torch
 from .tokenizer import get_tokenizer
 from typing import Union,List
 
-
 def tokenize(texts: Union[str, List[str]], context_length: int = 77, truncate: bool = False) -> Union[torch.IntTensor, torch.LongTensor]:
     """
     Returns the tokenized representation of given input string(s)
